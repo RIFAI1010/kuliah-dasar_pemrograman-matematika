@@ -20,10 +20,10 @@ def pilih_menu(pilihan, teks_nol):
         print("Pilihan tidak tersedia. Masukkan salah satu nomor pada menu.")
 
 
-def pilih_tindakan(ada_submenu=True):
+def pilih_tindakan(tampilkan_opsi_kembali=True):
     print("\nPilih tindakan")
     pilihan = ["Lihat contoh soal dan penjelasan", "Gunakan rumus"]
-    if ada_submenu:
+    if tampilkan_opsi_kembali:
         pilihan.append("Kembali")
     return pilih_menu(pilihan, "Kembali ke menu awal")
 
@@ -121,8 +121,8 @@ def menu_bangun_datar():
         if nomor == 0:
             return
         bangun = pilihan[nomor - 1]
-        ke_menu_awal = menu_rumus_bangun_datar(bangun, jalur + " > " + bangun)
-        if ke_menu_awal:
+        ke_menu_pilihan = menu_rumus_bangun_datar(bangun, jalur + " > " + bangun)
+        if ke_menu_pilihan:
             return
 
 
@@ -323,8 +323,8 @@ def menu_matriks():
         if nomor == 0:
             return
         operasi = pilihan[nomor - 1]
-        ke_menu_awal = menu_rumus_matriks(operasi, jalur + " > " + operasi)
-        if ke_menu_awal:
+        ke_menu_pilihan = menu_rumus_matriks(operasi, jalur + " > " + operasi)
+        if ke_menu_pilihan:
             return
 
 
